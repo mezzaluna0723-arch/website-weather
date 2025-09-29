@@ -1,0 +1,129 @@
+/* Reset & Umum */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Fira Code', monospace, sans-serif;
+
+  /* Tambahkan background image */
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('img/505182d81a8d56273b2a636117f178f6\ 1.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+/* Wrapper Aplikasi */
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Form Pencarian */
+.form {
+  margin-bottom: 20px;
+}
+
+.keyword {
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+}
+
+.btn-search {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-search:hover {
+  background-color: #1565c0;
+}
+
+/* Cuaca Saat Ini */
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+/* Prakiraan Cuaca */
+.forecast-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.forecast-item {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  border-radius: 15px;
+  padding: 15px;
+  width: 120px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forecast-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.forecast-item img {
+  width: 50px;
+}
+
+/* Riwayat Pencarian */
+#history-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.history-item {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  padding: 10px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.history-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.history-item img {
+  width: 50px;
+}
+
+.history-item small {
+  display: block;
+  font-size: 10px;
+  margin-top: 5px;
+}
